@@ -25,18 +25,19 @@ class ResultPage extends StatelessWidget {
 
     String result = "";
     if (score >= 5)
-      result = "You are healthy today! \n niceee  \n by  ' Jad ' ";
+      result = "You are healthy today! \n niceee  \n by  ' Jad '\n thanks ";
     else if (score >= 3)
-      result = "You are moderately healthy today.\n get better soon \n Jad ️";
+      result = "You are moderately healthy today.\n get better soon \n  by Jad ️\n thanks";
     else
-      result = "You are not healthy today.  \n pls be more careful  \n Jad";
+      result = "You are not healthy today.  \n pls be more careful  \n  by Jad\n thanks";
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.yellow,
+        backgroundColor: Colors.blue,
         title: Text("Result", style: TextStyle(color: Colors.black)),
         centerTitle: true,
         leading: IconButton(
+
           icon: Icon(Icons.arrow_back, color: Colors.black),
           onPressed: () {
             Navigator.pop(context);

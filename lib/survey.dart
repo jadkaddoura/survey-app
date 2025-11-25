@@ -46,7 +46,14 @@ class _SurveyPageState extends State<SurveyPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.yellow,
+        backgroundColor: Colors.blue,
+
+        leading: IconButton(
+
+          icon: Icon(Icons.restart_alt, color: Colors.black),
+          onPressed: () {
+          },
+        ),
         title: Text("Daily Health Survey", style: TextStyle(color: Colors.black)),
         centerTitle: true,
 
